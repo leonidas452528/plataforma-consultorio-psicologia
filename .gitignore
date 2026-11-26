@@ -1,0 +1,64 @@
+# Dependencies
+node_modules/
+venv/
+
+# Build
+dist/
+build/
+
+# Environment / Secrets
+.env
+backend/.env
+backend/credentials.json
+backend/token.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+instance/
+
+# Logs
+backend/logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+# dependencias y builds
+node_modules/
+dist/
+build/
+.next/
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+bin/
+obj/
+.vs/
+# secretos y datos locales
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite3
+credentials*.json
+token.json
+instance/
+logs/
+*.log
+# modelos pesados
+*.pt
+*.pth
+*.h5
+*.onnx
+# sistema
+.DS_Store
+Thumbs.db
+.~lock*

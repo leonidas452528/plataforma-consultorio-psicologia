@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -E \"^-.*\\\\.\\(json|js|ts|md|yml|yaml|rc\\)$\")",
+      "Bash(du -sh /d/Disco/samurai/doctora/*)",
+      "Bash(python -c \"from werkzeug.security import generate_password_hash; print\\(generate_password_hash\\('Sandra2025!'\\)\\)\")",
+      "Bash(python -c ':*)",
+      "Bash(gh pr:*)",
+      "Bash(npm list:*)",
+      "Bash(npm install:*)",
+      "Bash(python3 -c \"import secrets; print\\(secrets.token_hex\\(32\\)\\)\")",
+      "Bash(python -c \"import secrets; print\\(secrets.token_hex\\(32\\)\\)\")",
+      "Bash(pip install:*)",
+      "Bash(pip show:*)",
+      "Bash(pip list:*)",
+      "Bash(timeout 5 uvicorn app.main:app --port 5001)",
+      "Bash(printf 'from app.db.base import Base\\\\nfrom app.db.session import SessionLocal, engine, get_db, check_db_connection\\\\n__all__ = [\"Base\", \"SessionLocal\", \"engine\", \"get_db\", \"check_db_connection\"]\\\\n')",
+      "Bash(python -c \"from app.schemas import *; print\\('OK — todos los schemas importados'\\)\")",
+      "Bash(python -c \"from app.services import ChatbotManager, GoogleCalendarManager, verify_captcha; print\\('OK'\\)\")",
+      "Bash(python -c \"from app.main import app; print\\('OK — app cargada'\\)\")",
+      "Bash(python -c \"from app.main import app; print\\('OK — app cargada con', len\\([r for r in app.routes if hasattr\\(r,'path'\\) and r.path.startswith\\('/api'\\)]\\), 'rutas'\\)\")",
+      "Bash(pip freeze:*)",
+      "Bash(rm -f requirements-fastapi.txt)",
+      "Bash(python -c \"from app.main import app; print\\('app carga OK —', len\\([r for r in app.routes if hasattr\\(r,'path'\\) and r.path.startswith\\('/api'\\)]\\), 'rutas'\\)\")",
+      "Bash(python -c \"from app.main import app; print\\('OK'\\)\")",
+      "Bash(python -c \"from app.main import app; print\\('app OK —', len\\([r for r in app.routes if hasattr\\(r,'path'\\) and r.path.startswith\\('/api'\\)]\\), 'rutas'\\)\")",
+      "Bash(find . -type d -name __pycache__ -exec rm -rf {} +)"
+    ]
+  }
+}
